@@ -11,3 +11,13 @@ the two left usb ports are 8081 and 8082
 to use cameras open a webpage and type in 192.168.1.111:8081 (8081 or 8082)
 
 Raspberry Pi defaulted to 10.0.78.97 when hooked up to robot
+
+if the camera server doesn't start on startup or needs to be stopped or reset then the command is
+sudo service motion start
+sudo service motion stop
+sudo service motion restart 
+
+to edit the motion code 
+sudo nano /etc/motion/motion.conf
+                     /thread1.conf
+                     /thread2.conf
