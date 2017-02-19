@@ -9,6 +9,7 @@ http://www.lavrsen.dk/foswiki/bin/view/Motion/RunningMotionConfigFiles
 
 the two left usb ports are 8081 and 8082
 to use cameras open a webpage and type in 192.168.1.111:8081 (8081 or 8082)
+*port needs to be changed to a frc permitted port*
 
 Raspberry Pi defaulted to 10.0.78.97 when hooked up to robot
 
