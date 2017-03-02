@@ -7,11 +7,12 @@ max framerate is set to 100
 http://www.lavrsen.dk/foswiki/bin/view/Motion/RunningMotionConfigFiles
 -setting up threads for the separate cameras
 
-the two left usb ports are 8081 and 8082
-to use cameras open a webpage and type in 192.168.1.111:8081 (8081 or 8082)
+
+to use cameras open a webpage and type in 192.168.1.111:5851 (5851 or 5852) 
+*** not entirely sure it is set in the individual camera thread configs***
 *port needs to be changed to a frc permitted port*
 
-Raspberry Pi defaulted to 10.0.78.97 when hooked up to robot
+Raspberry Pi defaulted to 10.0.78.19 when hooked up to robot
 
 if the camera server doesn't start on startup or needs to be stopped or reset then the command is
 sudo service motion start
